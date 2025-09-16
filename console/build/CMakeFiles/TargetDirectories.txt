@@ -1,0 +1,4 @@
+/home/bejmach/School/Qt/czerwiec2024_2/console/build/CMakeFiles/project_lib.dir
+/home/bejmach/School/Qt/czerwiec2024_2/console/build/CMakeFiles/inf04.dir
+/home/bejmach/School/Qt/czerwiec2024_2/console/build/CMakeFiles/edit_cache.dir
+/home/bejmach/School/Qt/czerwiec2024_2/console/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/inf04.dir/link.d CMakeFiles/inf04.dir/main.cpp.o -o inf04  libproject_lib.a
